@@ -11,6 +11,7 @@
 | Проверка изменений | `<!-- verification:start -->` … `<!-- verification:end -->` | [verification-rules.md](verification-rules.md) |
 | Context7 | `<!-- context7:start -->` … `<!-- context7:end -->` | [context7.md](context7.md), только если пользователь выбрал его использовать |
 | Оркестрация | `<!-- orchestration:start -->` … `<!-- orchestration:end -->` | эта справка, только если навык `orchestration` доступен |
+| Веб-дизайн | `<!-- web-design:start -->` … `<!-- web-design:end -->` | эта справка, дословно, только если в проекте есть веб-интерфейс |
 | Поведенческие правила | `<!-- behavior:start -->` … `<!-- behavior:end -->` | эта справка, дословно |
 
 Каждый блок встречается в файле один раз. Блоки других навыков с собственными маркерами не изменяй и не перемещай. Исключение — устаревший блок `agents-md-orchestration`: удаляй его по ответу пользователя.
@@ -41,6 +42,10 @@
 <!-- orchestration:start -->
 …
 <!-- orchestration:end -->
+
+<!-- web-design:start -->
+…
+<!-- web-design:end -->
 
 ## Дополнительные правила проекта   ← только при переносе правил без подходящего блока
 
@@ -106,6 +111,33 @@ Vault: `{VaultPath}` — актуальное описание устройст�
 
 В T3 Code в начале каждой рабочей задачи используй навык `orchestration`, если он доступен в текущей среде. Если навыка нет, работай по остальным правилам этого файла.
 <!-- orchestration:end -->
+```
+
+## Блок веб-дизайна
+
+Добавляй, только если в проекте есть веб-интерфейс: HTML-страницы, CSS, компоненты UI-фреймворков (React, Vue, Svelte, Angular и подобных), шаблоны страниц. Бэкенд, CLI и библиотеки без интерфейса блок не получают. Вставляй **дословно**; при повторном запуске сверь блок с шаблоном и восстанови расхождения. Если веб-интерфейса нет, а блок уже есть, оставь его.
+
+```markdown
+<!-- web-design:start -->
+## Веб-дизайн
+
+Do not:
+
+- use Inter
+- use Instrument Serif
+- use Geist
+- use monospace
+- use em dash
+- add pills
+- add borders all over the place
+- animate stuff
+- create complex line art
+- add micro text below UI components
+- use more than Regular and Bold cuts
+- use more than 4 type scales
+- use more than 2 colors and 3 shades
+- use dividers
+<!-- web-design:end -->
 ```
 
 ## Блок поведенческих правил
